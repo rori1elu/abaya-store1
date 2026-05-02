@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>تسجيل الدخول</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 300px;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #d291bc;
+  color: white;
+  cursor: pointer;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+<h2>💖 تسجيل الدخول</h2>
+
+<input type="email" id="email" placeholder="اكتب ايميلك">
+
+<button onclick="login()">دخول</button>
+</div>
+
+<script>
+function login(){
+  let email = document.getElementById("email").value;
+  if(email === ""){
+    alert("اكتبي الايميل");
+  } else {
+    window.location.href = "store.html";
+  }
+}
+</script>
+
+</body>
+</html>
